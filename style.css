@@ -1285,3 +1285,160 @@ a:hover {
     font-size: 0.9em;
     color: #405962;
 }
+
+/* =========================
+   Light theme: ocean and mountains (2026-12)
+   Overrides the darker night palette above.
+   Ocean #0b5a85 / #0e7fb5, lagoon #1fb3b0, mountain #2f7d55, sun #ffd970
+========================= */
+body {
+    background:
+        linear-gradient(180deg, rgba(232, 246, 253, 0.80) 0%, rgba(214, 240, 238, 0.70) 55%, rgba(226, 241, 226, 0.84) 100%),
+        url('figures/honolulu.jpg');
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+}
+
+body::before { display: none; }
+
+header {
+    background: rgba(255, 255, 255, 0.92);
+    color: #0b3d5c;
+    border-bottom: 3px solid transparent;
+    border-image: linear-gradient(90deg, #0e7fb5, #1fb3b0 50%, #2f7d55) 1;
+}
+
+nav ul li a {
+    background-color: rgba(14, 127, 181, 0.07);
+    color: #0b4a6e;
+    border: 1px solid rgba(14, 127, 181, 0.24);
+}
+
+nav ul li a.active {
+    background-color: #0e7fb5;
+    border-color: #0e7fb5;
+    color: white;
+}
+
+nav ul li a:hover {
+    background-color: rgba(31, 179, 176, 0.16);
+}
+
+main {
+    background-color: rgba(255, 255, 255, 0.93);
+    border-color: rgba(255, 255, 255, 0.70);
+    box-shadow: 0 20px 56px rgba(11, 90, 133, 0.16);
+}
+
+section h2 {
+    color: #0b3d5c;
+    border-bottom-color: rgba(14, 127, 181, 0.25);
+}
+
+footer {
+    background: linear-gradient(90deg, #0b5a85, #2f7d55);
+    border-top: 0;
+}
+
+.eyebrow,
+.section-kicker {
+    color: #2f7d55;
+}
+
+.hero {
+    background:
+        linear-gradient(110deg, rgba(8, 78, 120, 0.86), rgba(14, 127, 181, 0.62) 55%, rgba(31, 179, 176, 0.35)),
+        url('figures/honolulu.jpg');
+    background-size: cover;
+    background-position: center;
+    border-color: rgba(255, 255, 255, 0.60);
+    box-shadow: 0 22px 60px rgba(11, 90, 133, 0.22);
+}
+
+.hero .eyebrow,
+.members-hero .section-kicker,
+.prospective-hero .section-kicker {
+    color: #ffd970;
+}
+
+.hero-actions a {
+    background: rgba(255, 255, 255, 0.20);
+    border-color: rgba(255, 255, 255, 0.50);
+}
+
+.hero-actions a + a {
+    background: rgba(255, 255, 255, 0.10);
+}
+
+.signal-panel {
+    background:
+        linear-gradient(135deg, rgba(11, 90, 133, 0.92), rgba(47, 125, 85, 0.86)),
+        url('figures/belle2.jpeg');
+    background-size: cover;
+    background-position: center;
+}
+
+.focus-grid li {
+    background: linear-gradient(180deg, #ffffff, #eaf6fb);
+    border-color: rgba(14, 127, 181, 0.16);
+}
+
+.news-list li {
+    background: linear-gradient(180deg, #ffffff, #f0f8fc);
+    border-color: rgba(14, 127, 181, 0.16);
+    border-left: 5px solid #1fb3b0;
+}
+
+.news-list:not(.news-list-archive) li:first-child {
+    background:
+        linear-gradient(100deg, rgba(11, 90, 133, 0.93), rgba(14, 105, 118, 0.93)),
+        url('figures/topbs.png');
+    background-size: cover;
+    background-position: center;
+    border-left-color: #ffd970;
+}
+
+.news-list:not(.news-list-archive) li:first-child .news-date,
+.news-list:not(.news-list-archive) li:first-child a {
+    color: #ffe08a;
+}
+
+.news-date,
+.news-archive summary {
+    color: #0b6e8f;
+}
+
+.research-card {
+    background: linear-gradient(180deg, #ffffff, #eef7fb);
+    border-color: rgba(14, 127, 181, 0.16);
+}
+
+.research-card h3 {
+    color: #0b3d5c;
+}
+
+.research-card-feature {
+    background:
+        linear-gradient(110deg, rgba(11, 90, 133, 0.92), rgba(47, 125, 85, 0.82)),
+        url('figures/collimator.jpeg');
+    background-size: cover;
+    background-position: center;
+}
+
+.members-hero {
+    background:
+        linear-gradient(110deg, rgba(11, 90, 133, 0.92), rgba(47, 125, 85, 0.82)),
+        url('figures/belle2.jpeg');
+    background-size: cover;
+    background-position: center;
+}
+
+.research-card-feature h3,
+.research-card-feature p {
+    color: white;
+}
+
+.prospective-hero::after {
+    background: linear-gradient(90deg, rgba(8, 70, 110, 0.70), rgba(8, 70, 110, 0.08));
+}
